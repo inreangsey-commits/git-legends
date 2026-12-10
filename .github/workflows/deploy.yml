@@ -28,7 +28,7 @@ jobs:
         uses: actions/checkout@v6
 
       - name: Vérifier les variables et le secret
-      env:
+        env:
           SAS_TOKEN: "TODO"
         run: |
           erreur=0
