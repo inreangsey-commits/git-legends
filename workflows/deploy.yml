@@ -14,9 +14,9 @@ concurrency:
 
 env:
   STORAGE_PREFIX: stesgitpgit
-  CLASS_NAME: "TODO"
-  GROUP_NAME: "TODO"
-  TEAM_MEMBERS: "TODO"
+  CLASS_NAME: ${{ vars.CLASS_NAME }}
+  GROUP_NAME: ${{ vars.GROUP_NAME }}
+  TEAM_MEMBERS: ${{ vars.TEAM_MEMBERS }}
 
 jobs:
   deploy:
@@ -28,8 +28,7 @@ jobs:
         uses: actions/checkout@v6
 
       - name: Vérifier les variables et le secret
-        env:
-          SAS_TOKEN: "TODO"
+      
         run: |
           erreur=0
           if [[ ! "$CLASS_NAME" =~ ^SRC[A-Z0-9]{1,6}$ ]]; then
