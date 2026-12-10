@@ -78,7 +78,7 @@ jobs:
 
       - name: Déployer sur Azure
         env:
-          AZURE_STORAGE_SAS_TOKEN: "TODO"
+          AZURE_STORAGE_SAS_TOKEN: ${{ secrets.AZURE_STORAGE_SAS_TOKEN }}
         run: |
           # ex. stesgitpgitsrc2
           export AZURE_STORAGE_ACCOUNT="${STORAGE_PREFIX}${CLASS_NAME,,}"
