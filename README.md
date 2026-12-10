@@ -131,3 +131,9 @@ Le site fonctionne sans serveur : vous pouvez l'ouvrir directement dans un navig
 - Annuler un commit déjà poussé sans réécrire l'historique.
 - Empêcher toute modification directe de `main` : tout doit passer par une relecture.
 - Ajouter une cinquième statistique aux cartes.
+
+Equipe 3 du TP
+AKYAR Emir
+HASAJ Andi
+JEEROOBURKHAN Arshaad
+IN Reangsey
